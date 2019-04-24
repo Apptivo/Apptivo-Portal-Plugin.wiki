@@ -18,3 +18,5 @@ Installation Steps:
 Additional settings included that can be left as default and operate fine.  Auth_Method has a few options with Apptivo based authentication, but you also might want to integrate with your own SSO, or your Wordpress user management.  If you want to change how the login page operates, find the function cases_login within apptivoportal-cases.php.
 
 
+![](https://www.apptivo.com/wp-content/uploads/2019/04/acportal.png)
+
